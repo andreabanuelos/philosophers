@@ -1,5 +1,6 @@
 NAME = philo
 
+
 CFLAGS = -Wall -Wextra -Werror -Iincludes -g
 CC = cc
 
